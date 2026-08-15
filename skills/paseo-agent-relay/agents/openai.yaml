@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paseo Agent Relay"
+  short_description: "Continue work safely across AI providers"
+  default_prompt: "Use $paseo-agent-relay to coordinate this task in Paseo and safely relay it when the active provider reaches a confirmed usage limit."
